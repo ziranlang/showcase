@@ -1,0 +1,92 @@
+[
+  {
+    "id": "shovey",
+    "name": "Shovey",
+    "publisher": "Waozi",
+    "description": "Solve tile puzzles and build your own levels.",
+    "url": "https://shovey.xyz/",
+    "preview": "screenshot",
+    "color": "sand"
+  },
+  {
+    "id": "kanban",
+    "name": "Kanban",
+    "publisher": "Kryon",
+    "description": "Organize projects on boards and filter cards.",
+    "url": "https://git.waozi.xyz/kryon/kanban",
+    "preview": "screenshot",
+    "color": "lilac"
+  },
+  {
+    "id": "breeze",
+    "name": "Breeze",
+    "publisher": "Waozi",
+    "description": "Arrange a personal launcher for everyday tools.",
+    "url": "https://git.waozi.xyz/waozi/breeze",
+    "preview": "icon",
+    "color": "sky"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal",
+    "publisher": "Kryon",
+    "description": "Run shells in tabs and panes with scrollback.",
+    "url": "https://git.waozi.xyz/kryon/terminal",
+    "preview": "screenshot",
+    "color": "mint"
+  },
+  {
+    "id": "diary",
+    "name": "Diary",
+    "publisher": "Waozi",
+    "description": "Keep a daily journal with Markdown and attachments.",
+    "url": "https://git.waozi.xyz/waozi/diary",
+    "preview": "icon",
+    "color": "peach"
+  },
+  {
+    "id": "workbook",
+    "name": "Workbook",
+    "publisher": "Kryon",
+    "description": "Open spreadsheets, calculate formulas and chart data.",
+    "url": "https://git.waozi.xyz/kryon/workbook",
+    "preview": "screenshot",
+    "color": "mint"
+  },
+  {
+    "id": "lumi",
+    "name": "Lumi",
+    "publisher": "Waozi",
+    "description": "Follow interactive guides through an app.",
+    "url": "https://git.waozi.xyz/waozi/lumi",
+    "preview": "icon",
+    "color": "sand"
+  },
+  {
+    "id": "explorer",
+    "name": "Explorer",
+    "publisher": "Kryon",
+    "description": "Browse folders in tabs and move files between locations.",
+    "url": "https://git.waozi.xyz/kryon/explorer",
+    "preview": "screenshot",
+    "color": "sky"
+  },
+  {
+    "id": "practice",
+    "name": "Practice",
+    "publisher": "Waozi",
+    "description": "Organize practice sessions and record progress.",
+    "url": "https://git.waozi.xyz/waozi/practice",
+    "preview": "icon",
+    "color": "lilac"
+  },
+  {
+    "id": "habits",
+    "name": "Habits",
+    "publisher": "Waozi",
+    "description": "Schedule habits, log entries and review progress.",
+    "url": "https://git.waozi.xyz/waozi/habits",
+    "preview": "icon",
+    "color": "mint"
+  }
+]

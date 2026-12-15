@@ -1,6 +1,5 @@
-## App
+What can people do with this app, and where does it use Ziran?
 
-Link to the app and describe how it uses Ziran.
-
-- [ ] I checked the link while signed out.
-- [ ] I added or updated the listing under its publisher in `README.md`.
+- [ ] I added or updated one entry in `apps.json`.
+- [ ] The app link works while signed out.
+- [ ] I have permission to share the preview in `images/` and it contains no private data.
